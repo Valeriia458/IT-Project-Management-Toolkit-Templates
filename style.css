@@ -327,7 +327,7 @@ textarea:focus-visible {
 }
 
 .hero .btn-secondary:hover {
-    background: var(--surface-color);
+    background: #FCEDD8;
     border-color: #2C2269;
     color: #2C2269;
 }
