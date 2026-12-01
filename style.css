@@ -1040,9 +1040,9 @@ textarea:focus-visible {
 
 .catalog-toolbar input:focus,
 .catalog-toolbar select:focus {
-    outline: 3px solid var(#2C2269);
+    outline: 3px solid #2C2269;
     outline-offset: 2px;
-    border-color: var(#2C2269);
+    border-color: #2C2269;
 }
 
 .access-note {
