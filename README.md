@@ -60,9 +60,16 @@ Let's make project management easier and more accessible together!
 ## ⭐ How to support
 If you find these templates helpful for your PM journey, please **give this repository a star!** It helps other aspiring PMs find these resources and supports my professional growth.
 
-## 👩🏻‍💻 About the Author
-I am an aspiring Project Manager focused on the IT and GameDev industries. 
-* [**My LinkedIn**](https://www.linkedin.com/in/valeriia-bovsunovska-aa8615312/)
+<h2>
+  <img
+    width="40"
+    height="40"
+    alt="Author avatar"
+    src="https://github.com/user-attachments/assets/d858a8ca-27eb-42db-80a1-90c25c92541c"
+  />
+  About the Author
+</h2>
+I am an aspiring Project Manager focused on the IT and GameDev industries.  [**My LinkedIn**](https://www.linkedin.com/in/valeriia-bovsunovska-aa8615312/)
 
 
 <img width="697" height="700" alt="Work from home" src="https://github.com/user-attachments/assets/94b24747-bf3f-486e-906b-1c6082ca6e10" />
