@@ -1030,7 +1030,7 @@ textarea:focus-visible {
     width: 100%;
     min-height: 2.75rem;
     padding: 0.55rem 0.7rem;
-    border: 1px solid var(--border-strong-color);
+    border: 1px solid #2C2269;
     border-radius: 4px;
     background: var(--surface-color);
     color: var(--text-color);
