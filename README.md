@@ -61,12 +61,7 @@ Let's make project management easier and more accessible together!
 If you find these templates helpful for your PM journey, please **give this repository a star!** It helps other aspiring PMs find these resources and supports my professional growth.
 
 <h2>
-  <img
-    width="40"
-    height="40"
-    alt="Author avatar"
-    src="https://github.com/user-attachments/assets/d858a8ca-27eb-42db-80a1-90c25c92541c"
-  />
+ <img width="40" height="40" alt="Untitled design" src="https://github.com/user-attachments/assets/0724e836-c33e-4ae7-a34b-f2c5c703e88a" />
   About the Author
 </h2>
 
@@ -85,6 +80,7 @@ I am an aspiring Project Manager focused on the IT and GameDev industries.
 
 
    
+
 
 
 
